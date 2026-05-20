@@ -1,0 +1,15 @@
+target/
+*.class
+*.jar
+*.war
+*.log
+*.tmp
+.idea/
+*.iml
+.settings/
+.project
+.classpath
+.vscode/
+*.local
+.env
+application-local.yml
